@@ -1,0 +1,2 @@
+# Trained model artifacts are written here by training/train.py:
+#   scaler.pkl, xgboost.json, lightgbm.txt, catboost.cbm, metadata.json, reports/

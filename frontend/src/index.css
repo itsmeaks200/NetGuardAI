@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #0b0f1a;
+  color: #e5e7eb;
+}
+
+@layer components {
+  .panel {
+    @apply bg-soc-panel border border-soc-border rounded-xl p-4;
+  }
+  .btn {
+    @apply px-3 py-2 rounded-lg bg-soc-info/90 hover:bg-soc-info text-white text-sm font-medium transition;
+  }
+  .input {
+    @apply bg-soc-bg border border-soc-border rounded-lg px-3 py-2 text-sm text-gray-100 outline-none focus:border-soc-info w-full;
+  }
+}

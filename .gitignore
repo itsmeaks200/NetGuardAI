@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Builds
+dist/
+build/
+frontend/dist/
+
+# Env / secrets
+.env
+**/.env
+!.env.example
+
+# Model artifacts (trained, large)
+ml-service/models/*.pkl
+ml-service/models/*.json
+ml-service/models/*.txt
+ml-service/models/*.cbm
+ml-service/models/reports/
+!ml-service/models/.gitkeep
+
+# Data
+capture-service/data/*.pcap
+
+# Logs / misc
+*.log
+.DS_Store
+coverage/
+.vitest/
